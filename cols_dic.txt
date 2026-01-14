@@ -1,0 +1,44 @@
+0: 1.1 Edad:
+1: 1.2 Género:
+2: 3. Evaluación de Habilidades Blandas
+3: A continuación, por favor evalúa qué tan bien consideras que desarrollaste las siguientes habilidades blandas durante tu formación en la EPN. Usa una escala de 1 a 5, donde 1 = Nada desarrollado y 5 = Totalmente desarrollado. [Comunicación eficaz en español: capacidad para expresarse con claridad, coherencia y adecuación, tanto de forma oral como escrita, en contextos profesionales, académicos y sociales.]
+4: A continuación, por favor evalúa qué tan bien consideras que desarrollaste las siguientes habilidades blandas durante tu formación en la EPN. Usa una escala de 1 a 5, donde 1 = Nada desarrollado y 5 = Totalmente desarrollado. [Comunicación eficaz en inglés (B2): capacidad para expresarse con claridad, coherencia y adecuación, tanto de forma oral como escrita, en contextos profesionales, académicos y sociales.]
+5: A continuación, por favor evalúa qué tan bien consideras que desarrollaste las siguientes habilidades blandas durante tu formación en la EPN. Usa una escala de 1 a 5, donde 1 = Nada desarrollado y 5 = Totalmente desarrollado. [Compromiso ético: actuar con responsabilidad, honestidad y respeto a la diversidad y al marco normativo, con capacidad de autocrítica y sentido de responsabilidad social.]
+6: A continuación, por favor evalúa qué tan bien consideras que desarrollaste las siguientes habilidades blandas durante tu formación en la EPN. Usa una escala de 1 a 5, donde 1 = Nada desarrollado y 5 = Totalmente desarrollado. [Trabajo en equipo y liderazgo: participación activa en equipos diversos, con habilidades de negociación, resolución de conflictos y ejercicio de un liderazgo colaborativo.]
+7: A continuación, por favor evalúa qué tan bien consideras que desarrollaste las siguientes habilidades blandas durante tu formación en la EPN. Usa una escala de 1 a 5, donde 1 = Nada desarrollado y 5 = Totalmente desarrollado. [Responsabilidad social y sostenibilidad: comprensión crítica de los impactos sociales, ambientales y económicos de la práctica profesional, así como la formulación de soluciones con enfoque de desarrollo sostenible.]
+8: A continuación, por favor evalúa qué tan bien consideras que desarrollaste las siguientes habilidades blandas durante tu formación en la EPN. Usa una escala de 1 a 5, donde 1 = Nada desarrollado y 5 = Totalmente desarrollado. [Gestión de proyectos y recursos: planificación, organización y administración eficiente de recursos humanos, financieros, materiales y tecnológicos.]
+9: A continuación, por favor evalúa qué tan bien consideras que desarrollaste las siguientes habilidades blandas durante tu formación en la EPN. Usa una escala de 1 a 5, donde 1 = Nada desarrollado y 5 = Totalmente desarrollado. [Habilidades digitales y tecnológicas: uso ético, crítico y eficiente de tecnologías emergentes y existentes para la solución de problemas, la gestión de la información y el aprendizaje permanente.]
+10: 4. Inserción Laboral
+11: 4.1 ¿Actualmente estás trabajando?
+12: 4.1.1 Institución/Empresa donde trabajas:
+13: 4.1.2 País:
+14: 4.1.3 ¿A qué tipo pertenece la institución en la que laboras?
+15: 4.1.4 Modalidad de trabajo:
+16: 4.1.5 ¿Cuánto tiempo lleva trabajando en su empleo actual?
+17: 4.1.6 En una escala del 1 al 4 donde 1 es totalmente sin relación, y 4 es totalmente con relación ¿Cómo calificas la correspondencia entre tu formación académica y tu trabajo actual?
+18: 4.1.7 ¿Consideras que la formación académica ha contribuido a un mejor desempeño en tu vida profesional / laboral?
+19: 4.1.8 ¿Consideras que la formación en habilidades blandas (gestión, comunicación efectiva, liderazgo, trabajo en equipo, ética profesional, responsabilidad social, aprendizaje autónomo) recibida en la EPN fue suficiente para enfrentar los desafíos del entorno laboral?
+20: 4.1.9 ¿Qué habilidades blandas sientes que más te ayudaron en tu inserción laboral? [Gestión]
+21: 4.1.9 ¿Qué habilidades blandas sientes que más te ayudaron en tu inserción laboral? [Comunicación efectiva]
+22: 4.1.9 ¿Qué habilidades blandas sientes que más te ayudaron en tu inserción laboral? [Liderazgo]
+23: 4.1.9 ¿Qué habilidades blandas sientes que más te ayudaron en tu inserción laboral? [Trabajo en equipo]
+24: 4.1.9 ¿Qué habilidades blandas sientes que más te ayudaron en tu inserción laboral? [Ética profesional]
+25: 4.1.9 ¿Qué habilidades blandas sientes que más te ayudaron en tu inserción laboral? [Responsabilidad social]
+26: 4.1.9 ¿Qué habilidades blandas sientes que más te ayudaron en tu inserción laboral? [Aprendizaje autónomo]
+27: 4.1.9 ¿Qué habilidades blandas sientes que más te ayudaron en tu inserción laboral? [Todas las anteriores]
+28: 4.1.9 ¿Qué habilidades blandas sientes que más te ayudaron en tu inserción laboral? [Otro]
+29: 4.1.10 ¿Consideras que las prácticas preprofesionales y pasantías han contribuido a un mejor desempeño en tu vida profesional / laboral?
+30: 4.1.11 Rango salarial mensual (USD):
+31: 4.1.12 ¿Estas actualmente buscando trabajo?
+32: 4.1.13 ¿Por cuanto tiempo has estado buscando trabajo?
+33: 4.1.14 ¿Ha identificado alguna brecha o déficit en su formación académica que considere ha dificultado su inserción laboral?
+34: Si respondió "Sí", por favor especifique:
+35: 4.2 ¿Conoces o has utilizado la Bolsa de Empleo de la EPN?
+36: 6. Retroalimentación Abierta
+37: 6.1 ¿Qué asignaturas te resultaron más relevantes durante la carrera? Para completar esta pregunta realizarlo separando por comas: Ejemplo: Estática, Mecánica de materiales, Dinámica
+38: 6.2 ¿Qué temas/áreas/contenido consideras que debieron incluirse en tu proceso de formación? Para completar esta pregunta realizarlo separando por comas: Ejemplo: Importancia de las buenas prácticas de TICS, TICS, Cobit
+39: 6.3 ¿Qué recomendaciones darías para mejorar la formación en tu carrera?
+40: 6.4 ¿Qué habilidades blandas crees que debieron ser fortalecidas mejor durante tu formación?
+41: 6.5 Si pudieras agregar una habilidad blanda a tu formación académica, ¿cuál sería y cómo la aplicarías en tu carrera profesional?
+42: carrera
+43: anioGraduacion
